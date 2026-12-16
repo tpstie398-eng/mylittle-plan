@@ -1,0 +1,18 @@
+LITTLE PLAN - đưa lên Netlify có tài khoản
+
+Cấu trúc:
+  public/index.html            trang web
+  netlify/functions/db.mjs     nơi lưu tài khoản và dữ liệu
+  package.json, netlify.toml   cấu hình
+
+Cách 1 (dễ nhất): GitHub + Netlify
+ 1. Tạo repo mới trên github.com, bấm "uploading an existing file", kéo TOÀN BỘ nội dung thư mục này vào (giữ nguyên thư mục public và netlify), bấm Commit.
+ 2. Vào Netlify > Add new site > Import an existing project > GitHub > chọn repo. Giữ nguyên cài đặt (đã có netlify.toml) > Deploy.
+ 3. Mở link site, thử tạo tài khoản.
+
+Cách 2: Netlify CLI
+   npm i -g netlify-cli
+   netlify login
+   cd little-plan
+   npm install
+   netlify deploy --prod
